@@ -1,0 +1,33 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="borderGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Border frame -->
+  <rect x="50" y="50" width="1820" height="980" fill="none" stroke="url(#borderGradient)" stroke-width="8" rx="20"/>
+  
+  <!-- Corner decorations -->
+  <circle cx="100" cy="100" r="15" fill="#6366f1"/>
+  <circle cx="1820" cy="100" r="15" fill="#a855f7"/>
+  <circle cx="100" cy="980" r="15" fill="#a855f7"/>
+  <circle cx="1820" cy="980" r="15" fill="#6366f1"/>
+  
+  <!-- Top banner -->
+  <rect x="100" y="80" width="1720" height="60" fill="rgba(99, 102, 241, 0.1)" rx="10"/>
+  <text x="960" y="120" text-anchor="middle" fill="#6366f1" font-family="Arial, sans-serif" font-size="24" font-weight="bold">PhotoBooth Pro</text>
+  
+  <!-- Bottom banner -->
+  <rect x="100" y="940" width="1720" height="60" fill="rgba(168, 85, 247, 0.1)" rx="10"/>
+  <text x="960" y="980" text-anchor="middle" fill="#a855f7" font-family="Arial, sans-serif" font-size="20">Capture Your Moments</text>
+  
+  <!-- Corner flourishes -->
+  <path d="M 80 80 L 120 80 L 120 120 L 80 120 Z" fill="none" stroke="#6366f1" stroke-width="3"/>
+  <path d="M 1840 80 L 1800 80 L 1800 120 L 1840 120 Z" fill="none" stroke="#a855f7" stroke-width="3"/>
+  <path d="M 80 1000 L 120 1000 L 120 960 L 80 960 Z" fill="none" stroke="#a855f7" stroke-width="3"/>
+  <path d="M 1840 1000 L 1800 1000 L 1800 960 L 1840 960 Z" fill="none" stroke="#6366f1" stroke-width="3"/>
+</svg>
+
+
